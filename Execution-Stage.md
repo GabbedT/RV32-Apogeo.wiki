@@ -1,4 +1,4 @@
-# Execution Unit
+# Execution Stage
 
 ## Index 
 
