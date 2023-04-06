@@ -8,7 +8,7 @@
 
 [2.1 Overview]
 
-[2.2 Control Status Registers]
+[2.2 Control Status Registers](https://github.com/GabbedT/RV32-Apogeo/wiki/Control-Status-Registers)
 
 ## 3. Memory Description
 
