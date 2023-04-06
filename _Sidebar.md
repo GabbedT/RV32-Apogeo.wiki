@@ -16,7 +16,7 @@
 
 [3.2 External Interfaces]
 
-[3.3 Store Buffer]
+[3.3 Store Buffer](https://github.com/GabbedT/RV32-Apogeo/wiki/Store-Buffer)
 
 [3.4 Data Cache]
 
