@@ -1,5 +1,3 @@
-# Execution Stage
-
 ## Index 
 
 * [Introduction](#introduction)
