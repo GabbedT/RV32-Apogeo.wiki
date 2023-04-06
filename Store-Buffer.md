@@ -1,5 +1,3 @@
-# Store Buffer
-
 The store buffer is an important structure that helps to reduce the CPU latency due to waiting for the **store unit** to complete the write to the memory outside the CPU. Once a store operation is requested, the store unit simply *push the address and the data into the buffer*, once that is completed the store unit is idle and is able to accept new operations. This allows the store unit to perform operations in 1 clock cycle.
 
 To ensure coherency between memory units two techniques are adopted:
