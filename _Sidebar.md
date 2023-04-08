@@ -34,7 +34,7 @@
 
 [4.4 Decode Stage]
 
-[4.5 Issue Stage]
+[4.5 Issue Stage](https://github.com/GabbedT/RV32-Apogeo/wiki/Issue-Stage)
 
 [4.6 Execute Stage](https://github.com/GabbedT/RV32-Apogeo/wiki/Execution-Stage)
 
